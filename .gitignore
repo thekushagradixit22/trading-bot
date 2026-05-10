@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────────
+# .gitignore for Binance Futures Testnet Trading Bot
+# ─────────────────────────────────────────────────────────────────
+
+# ── Secrets / credentials ──────────────────────────────────────────
+.env
+*.key
+*.pem
+*.p12
+
+# ── Log files ──────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ── Virtual environments ───────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env.local
+
+# ── Build / distribution ──────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# ── Testing ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.coveragerc
+
+# ── IDEs ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Type checking ─────────────────────────────────────────────────
+.mypy_cache/
+.pytype/
